@@ -1,4 +1,4 @@
-* [Project Documentation](Project-Documentation)
+* Project Documentation
   * Main Functionalities
     * Show certificates
     * Create certificate
