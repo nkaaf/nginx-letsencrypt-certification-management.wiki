@@ -1,5 +1,5 @@
 * Project Documentation
-  * Main Functionalities
+  * [Main Functionalities](Main-Functionalities)
     * Show certificates
     * Create certificate
     * Revoke certificate
